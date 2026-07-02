@@ -20,7 +20,10 @@ Make sure you have the required Python libraries installed:
 ```bash
 pip install streamlit google-generativeai python-dotenv
 
+```
 2. Create a `.env` file in the root directory of your project and add your Google Gemini API key:
+```bash
+GEMINI_API_KEY="Your_Gemini_API_Key_Here"
 ```
 
 3. Run the Streamlit app:
