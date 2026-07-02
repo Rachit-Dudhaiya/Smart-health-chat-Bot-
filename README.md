@@ -28,7 +28,7 @@ GEMINI_API_KEY="Your_Gemini_API_Key_Here"
 
 3. Run the Streamlit app:
 ```bash
-streamlit run ai.py
+streamlit run ai_chat.py
 ```
 4. Open your browser and navigate to `http://localhost:8501` to interact with your personal AI chatbot.
 
